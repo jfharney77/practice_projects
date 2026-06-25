@@ -1,3 +1,37 @@
 # Secrets: never commit real .env files.
 # Templates (.env.template / .env.example) are safe and stay tracked.
 .env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Virtual environments (covers .venv, venv, .venv_311, .venv_312, etc.)
+.venv*/
+venv*/
+.pipvenv/
+
+# Node / frontend build output
+node_modules/
+dist/
+build/
+.next/
+.cache/
+
+# Logs & OS/editor cruft
+*.log
+.DS_Store
+Thumbs.db
+
+# Generated runtime data, caches, browser profiles, local databases
+*chrome_profile/
+**/graphify-out/cache/
+*.db
+*.sqlite
+*.sqlite3
