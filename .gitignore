@@ -1,0 +1,3 @@
+# Secrets: never commit real .env files.
+# Templates (.env.template / .env.example) are safe and stay tracked.
+.env
