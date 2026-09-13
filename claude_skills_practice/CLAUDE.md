@@ -54,3 +54,8 @@
 ## Skills
 When explaining code, read and follow `.claude/skills/explain-code/SKILL.md`.
 When writing apis for fastapi, flask, or django, read and follow `.claude/skills/api-conventions/SKILL.md`
+
+## Layout
+- `src/` holds the FastAPI app (`main.py`) and its client (`api_client.py`).
+- All shell scripts go in `scripts/` (there is no `script/` directory). Run them from this directory, e.g. `bash scripts/run.sh`.
+- The skills and explanations referenced above live one level up, in `../.claude/`.
